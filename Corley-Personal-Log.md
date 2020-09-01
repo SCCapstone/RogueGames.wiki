@@ -1,2 +1,2 @@
-*To be filled out by Logan*
-*I didn't know your last name so if it's wrong just edit the title -Mark*
+### Sep 1, 2020
+Created Unity project and configured git repo. I also created a simple 2D movement script in Unity.
