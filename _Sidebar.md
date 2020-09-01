@@ -1,4 +1,5 @@
 # Project Brimstone 
+[Home](https://github.com/SCCapstone/RogueGames/wiki)
 
 ## Logs
 * [Corely Personal Log]( https://github.com/SCCapstone/RogueGames/wiki/Corely-Personal-Log)
