@@ -7,3 +7,4 @@
 
 ## Tutorials
 
+* [Personal Log Tutorial](https://github.com/SCCapstone/RogueGames/wiki/Personal-Log-Tutorial)
