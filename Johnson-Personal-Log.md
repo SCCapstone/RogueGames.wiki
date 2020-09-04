@@ -1,1 +1,5 @@
-*To be filled out by Alex Johnson*
+### Alex Johnson Personal Log
+## 05 Sept 2020
+Performed 2 main tasks:
+1. Organize and lay out future plans for project, open issues for current tasks. This includes writing the report for our Team Meeting on August 31
+2. Go through basic Unity tutorial to begin familiarizing with system. Goal is to know basics, have a simple object move around. 
