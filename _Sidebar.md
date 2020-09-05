@@ -9,7 +9,7 @@
 * [Corley Personal Log]( https://github.com/SCCapstone/RogueGames/wiki/Corley-Personal-Log)
 * [Thompson Personal Log](https://github.com/SCCapstone/RogueGames/wiki/Thompson-Personal-Log)
 * [Johnson Personal Log](https://github.com/SCCapstone/RogueGames/wiki/Johnson-Personal-Log)
-* [McClamrock Personal Log](https://github.com/SCCapstone/RogueGames/wiki/McClaim-Personal-Log)
+* [McClamrock Personal Log](https://github.com/SCCapstone/RogueGames/wiki/McClamrock-Personal-Log)
 * [McCoy Personal Log](https://github.com/SCCapstone/RogueGames/wiki/McCoy-Personal-Log)
 
 ## Tutorials 
