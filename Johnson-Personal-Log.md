@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 11 Sept 2020
+Worked mainly on organization and User Stories. Lots of work getting habits in place and making sure everyone is doing alright. 
+
 ## 05 Sept 2020
 Performed 2 main tasks:
 1. Organize and lay out future plans for project, open issues for current tasks. This includes writing the report for our Team Meeting on August 31
