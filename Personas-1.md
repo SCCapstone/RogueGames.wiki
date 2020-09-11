@@ -1,4 +1,4 @@
-Jason is a 25 year old video game streamer living in California. Streaming and making videos for YouTube is Jason's full-time job and he relies on ad revenue, subscriptions, donations, and sponsorships for income. Jason has played video games his entire life and understands the market well. He is always on the look out for new exciting games to keep his content fresh and entertaining to bring in more viewers and increase his revenue.
+Charlie Martinez is a 25 year old video game streamer living in California. Streaming and making videos for YouTube is Jason's full-time job and he relies on ad revenue, subscriptions, donations, and sponsorships for income. Jason has played video games his entire life and understands the market well. He is always on the look out for new exciting games to keep his content fresh and entertaining to bring in more viewers and increase his revenue.
 
 Goals: He knows that unique gameplay is important for gripping players and viewers. A tight, quick game loop would make his runs unique and make editing videos easier.
 
