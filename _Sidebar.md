@@ -19,3 +19,6 @@
 
 ## Personas/User Stories
 * [User Stories](https://github.com/SCCapstone/RogueGames/wiki/User-Stories)
+* [Persona 1](https://github.com/SCCapstone/RogueGames/wiki/Personas-1)
+* [Persona 2](https://github.com/SCCapstone/RogueGames/wiki/Persona-2)
+* [Persona 3](https://github.com/SCCapstone/RogueGames/wiki/Persona-3)
