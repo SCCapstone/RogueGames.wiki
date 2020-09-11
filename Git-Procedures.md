@@ -5,7 +5,7 @@ Our repo uses the following branches:
 * **features**: Feature branches will be used to implement a particular feature of the game and are named as feature-_my-new-feature_. Once a feature has been implemented in its branch, the feature branch will be merged into develop. Most of our work will take place in feature branches.
 
 ## Workflow example
-If I want to work on a menus, I would `git checkout develop` and create a branch from it, `git checkout -b feature-menus`. Once I'm done editing, adding, and committing files, I would `git push -u origin feature-menus` to push it to GitHub with tracking so it can be pulled later. Once I'm done working on menus I would `git checkout develop` again and `git merge feature-menus` into it to be integrated into the rest of the game. The branch could then be deleted but it may be a good idea to leave it just in case we want to go back and change something later. Once everyone 
+If I want to work on a menus, I would `git checkout develop` and create a branch from it, `git checkout -b feature-menus`. Once I'm done editing, adding, and committing files, I would `git push -u origin feature-menus` to push it to GitHub with tracking so it can be pulled later. Once I'm done working on menus I would `git checkout develop` again and `git merge feature-menus` into it to be integrated into the rest of the game. The branch could then be deleted but it may be a good idea to leave it just in case we want to go back and change something later. Once everyone agrees that the develop branch is ready to ship, we would `git checkout master` and `git merge develop` into it.
 
 ## Common Branch Commands
 Show branches: `git branch -a`
