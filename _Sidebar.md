@@ -15,6 +15,7 @@
 
 ## Tutorials 
 * [Personal Log Tutorial](https://github.com/SCCapstone/RogueGames/wiki/Personal-Log-Tutorial)
+* [Git Procedure](https://github.com/SCCapstone/RogueGames/wiki/Git-Procedures)
 
 ## Personas/User Stories
 * [User Stories](https://github.com/SCCapstone/RogueGames/wiki/User-Stories)
