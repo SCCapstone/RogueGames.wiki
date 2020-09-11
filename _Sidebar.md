@@ -5,6 +5,11 @@
 ## Milestones
 * [Project Description ](https://github.com/SCCapstone/RogueGames/wiki/Project-Description) 
 * [Team Organization](https://github.com/SCCapstone/RogueGames/wiki/Team-Organization)
+### Personas/User Stories
+* [User Stories](https://github.com/SCCapstone/RogueGames/wiki/User-Stories)
+* [Persona 1](https://github.com/SCCapstone/RogueGames/wiki/Personas-1)
+* [Persona 2](https://github.com/SCCapstone/RogueGames/wiki/Persona-2)
+* [Persona 3](https://github.com/SCCapstone/RogueGames/wiki/Persona-3)
 
 ## Logs
 * [Corley Personal Log]( https://github.com/SCCapstone/RogueGames/wiki/Corley-Personal-Log)
@@ -16,9 +21,3 @@
 ## Tutorials 
 * [Personal Log Tutorial](https://github.com/SCCapstone/RogueGames/wiki/Personal-Log-Tutorial)
 * [Git Procedure](https://github.com/SCCapstone/RogueGames/wiki/Git-Procedures)
-
-## Personas/User Stories
-* [User Stories](https://github.com/SCCapstone/RogueGames/wiki/User-Stories)
-* [Persona 1](https://github.com/SCCapstone/RogueGames/wiki/Personas-1)
-* [Persona 2](https://github.com/SCCapstone/RogueGames/wiki/Persona-2)
-* [Persona 3](https://github.com/SCCapstone/RogueGames/wiki/Persona-3)
