@@ -1,6 +1,7 @@
 # Project Brimstone 
 * [Home](https://github.com/SCCapstone/RogueGames/wiki)
 * [Noteboard](https://github.com/SCCapstone/RogueGames/wiki/Note-Board)
+* [Meetings Logs](https://github.com/SCCapstone/RogueGames/wiki/Meeting-Logs)
 
 ## Milestones
 * [Project Description ](https://github.com/SCCapstone/RogueGames/wiki/Project-Description) 
