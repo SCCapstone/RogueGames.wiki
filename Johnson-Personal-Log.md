@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 19 Sept 2020
+Organized how designs would be delegated, brainstormed possible ideas. Sketched up 3 different themings for possible main menus along with general in-game UI sketch. 
+
 ## 11 Sept 2020
 Worked mainly on organization and User Stories. Lots of work getting habits in place and making sure everyone is doing alright. 
 
