@@ -7,3 +7,8 @@ I participated in our first group meeting and discussed roles that everybody wou
 ## **September 12th:**
 
 Set up an itch.io account for RogueGames, created the "Mark Livingston" persona and user stories, and completed the Basic RPG tutorial project in Unity. Currently working on the "Ruby's Adventure" 2D tutorial project in my spare time.
+
+
+## **September 19th:**
+
+Slight practice in Unity, playing around with UI/Menu designs. (Week taken up by family issues, unfortunately not much progress made as a result.)
