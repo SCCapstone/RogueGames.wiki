@@ -1,6 +1,6 @@
 **Place for weekly meeting logs**
 
-##Team Meeting 14 Sept 2020 Report##
+## Team Meeting 14 Sept 2020 Report ##
 
 This meeting focused on the next milestone due in 2 weeks: design. Main goals are to get a user-flow down and make sure each gameplay action has an identified procedure.
 
@@ -40,7 +40,7 @@ Mark: Interactables. Come up with basic sketches that deliver a concept (Dark, s
 Next week (Sept 21) we will get together and discuss ideas, see how we can combine our ideas into a single document. 
 
 
-##Team Meeting 07 Sept 2020 Report##
+## Team Meeting 07 Sept 2020 Report ##
 
 The team focused on the next milestone, Personas & User stories, in this meeting. 
 
