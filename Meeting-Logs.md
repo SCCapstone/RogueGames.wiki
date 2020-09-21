@@ -6,7 +6,7 @@ This meeting focused on the next milestone due in 2 weeks: design. Main goals ar
 
 Previous Week:
 
-	The Previous week, we Created our Personas and User Stories, making sure we have proper coverage of potential players. 
+The Previous week, we Created our Personas and User Stories, making sure we have proper coverage of potential players. 
 
 Design (week 1/2):
 
