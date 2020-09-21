@@ -1,4 +1,28 @@
 **Place for weekly meeting logs**
+## Team Meeting 21 Sept 2020 Report ##
+This meeting brought together group brainstorms and defined the wireframe project design description the team will use. 
+
+Previous week:
+The team brainstormed ideas for mechanics and systems the game will embody, including crafting, combat, interactables, and Menu/UI design. 
+
+Crafting:
+After discussing various options, the team decided to go with a hotbar-only inventory and a 'freeform' crafting system. All resources will be stored in small stack sizes, and the player will have to manage their 9-10 slots with which materials they wish to keep. Opening the crafting menu will repesent a freeform workplace where items can be dragged on top of each other and combined, or split (using a double-click?). This would be similar to the old alchemy mobile games without the problem of items getting cluttered there. Items will be returned to the hotbar when the crafting menu is closed. The player will be allowed a few sticky notes with labelled recipes they can follow, and potentially these can have hotkeys to auto-craft them. Additionally, the notebook may be filled out manually by players, allowing them to inscribe sticky notes. THis could be a Completion idea (collect and inscribe all the recipes in game)
+
+
+Combat:
+The combat will be focused on an absolute movement system (using wasd, possibly implementing a polar lock-on system). Enemies will emphasize certain characteristics and have design weaknesses for the player to exploit (low health swarm, slow and bulky, fast and weak, etc). Basic attacking items will include swords, bows/crossbows, and thrown potions. Potions may also be applied to different items to give them effects. 
+
+Interactables:
+Interactables will be out-of-combat objects and benefits that the player can use. Ideas include: altars to enhance crafting, locked doors with certain themes, previous bodies of the player, and stairs to the next floor. Additionally, there may be interactables relating to other systems: a scribes desk to record recipes, a crafting bench, a combat challenge, etc. 
+
+Ui/Menu:
+The Menu should follow a UX flowchart with similar structure as the analyzed games. This contains a main menu with submenus detailing: Ways to start a new game/continue, Player statistics (deaths, wins, enemies slain, etc), The recipe notebook (list, possibly organized by tags?), game options(graphics, audio, controls), and a quit option. The Pause menu should provide access to the recipe notebook, all options that can be changed in-game, and possibly the player stats. It should also provide a way to exit a run (and maybe save it? to work on later).
+The in-game UI should provide a way to access the inventory/hotbar, crafting interface, display the player health/lives, and open the pause menu. 
+
+Design (week 2/2):
+For this week, the team should develop wireframe examples of their systems. Assignments are the same as last week (Combat -> logan, Crafting -> lukas,  interactables -> mark, Ui/Menu-> James, Help/Critique-> Alex). Use one of the design systems Vidal has [here](https://capstone.cse.sc.edu/milestone/design/) and use it to develop the wireframe. Additionally, provide text descriptions of how each portion works. The basic idea is that a person could look at this and basically know how the game can be played. For example, the crafting system would show the inventory, the player dragging two items up to the workplace, dragging one item onto another, the items combining, and the player dragging the result back into their inventory. Make sure that the systems will be easy to understand and work on. Refer to [Vidal's requirements](https://capstone.cse.sc.edu/milestone/design/#grading-rubric) for guidelines on what is needed. Please also contact Alex for critique or aid in completing the task. 
+
+Everything should be completed by friday/Saturday and posted in your issue threads. This will allow us to compile the final design wiki page(s) for the deadline by Sunday (sept 27). Also, continue working on Unity tutorials, time permitting. 
 
 ## Team Meeting 14 Sept 2020 Report ##
 
