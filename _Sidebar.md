@@ -11,6 +11,7 @@
 * [Persona 1](https://github.com/SCCapstone/RogueGames/wiki/Personas-1)
 * [Persona 2](https://github.com/SCCapstone/RogueGames/wiki/Persona-2)
 * [Persona 3](https://github.com/SCCapstone/RogueGames/wiki/Persona-3)
+### Design
 
 ## Logs
 * [Corley Personal Log]( https://github.com/SCCapstone/RogueGames/wiki/Corley-Personal-Log)
