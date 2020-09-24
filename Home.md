@@ -8,6 +8,11 @@
 * [Persona 1](https://github.com/SCCapstone/RogueGames/wiki/Personas-1)
 * [Persona 2](https://github.com/SCCapstone/RogueGames/wiki/Persona-2)
 * [Persona 3](https://github.com/SCCapstone/RogueGames/wiki/Persona-3)
+* [UI](https://github.com/SCCapstone/RogueGames/wiki/User-Interface)
+* [Interactable](https://github.com/SCCapstone/RogueGames/wiki/Interactable)
+* [Crafting](https://github.com/SCCapstone/RogueGames/wiki/Crafting)
+* [Combat](https://github.com/SCCapstone/RogueGames/wiki/Combat)
+
 ## Tutorials
 
 * [Personal Log Tutorial](https://github.com/SCCapstone/RogueGames/wiki/Personal-Log-Tutorial)
