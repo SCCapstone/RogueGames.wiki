@@ -6,3 +6,7 @@ I began researching libraries for other 2D games in Unity.
 Looked up Assets on the unity Asset store. Found about 4 or 5 packs that we can use for the art for the character, enemies, resources, and backgrounds.
 ### September 21st
 Created possible crafting systems and recipes. Began working on a more definite deliverable of how the crafting system may look and present the wire frame example to the team.
+### September 24th
+Found more resources to use for the wireframe and began some wireframe worm on Figma.
+### September 26th
+Completed my wireframe and added screenshots of each of the options into our issues.
