@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 26 Sept 2020
+Helped critique and brainstorm about Design ideas, making sure the teams ideas also adhered to best-practices in the game-making industry. 
+
 ## 19 Sept 2020
 Organized how designs would be delegated, brainstormed possible ideas. Sketched up 3 different themings for possible main menus along with general in-game UI sketch. 
 
