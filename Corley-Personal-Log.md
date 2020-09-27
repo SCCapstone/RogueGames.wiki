@@ -3,3 +3,9 @@ Created Unity project and configured git repo. I also created a simple 2D moveme
 
 ### Sep 11, 2020
 I created testing and feature branches in our repo and created a wiki page detailing our protocols for making and merging branches. I also created the streamer persona, Jason Martinez.
+
+### Sep 20, 2020
+I created rough design concepts for enemies and combat strategies/systems.
+
+### Sep 26, 2020
+I finalized my enemy designs and combat dynamics with 3 wireframes. 1 is on enemy types and the other two are on early and late game combat examples.
