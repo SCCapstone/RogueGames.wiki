@@ -8,4 +8,5 @@ After one item is crafted the new crafted item stays in case the user wants to a
 ![](https://user-images.githubusercontent.com/69805332/94345412-857e3c80-fff3-11ea-8a13-4f37f1aeee2c.PNG)
 ![](https://user-images.githubusercontent.com/69805332/94345491-3ab0f480-fff4-11ea-8445-06ef2e131aea.PNG)
 
+This is the full example of how the alchemy crafting would work as once 2 possible materials combine they will be removed from your inventory and be used to create the item left in the bubble.
 The included text about the drop 2 items would likely just be for a tutorial and once they either cancel the text box or successfully craft something it would go away.
