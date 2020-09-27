@@ -12,3 +12,8 @@ Set up an itch.io account for RogueGames, created the "Mark Livingston" persona 
 ## **September 19th:**
 
 Slight practice in Unity, playing around with UI/Menu designs. (Week taken up by family issues, unfortunately not much progress made as a result.)
+
+
+## **September 19th:**
+
+Built wireframes for the main menu, pause menu, and in-game user interface.
