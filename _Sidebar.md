@@ -12,7 +12,7 @@
 * [Persona 2](https://github.com/SCCapstone/RogueGames/wiki/Persona-2)
 * [Persona 3](https://github.com/SCCapstone/RogueGames/wiki/Persona-3)
 ### [Design](https://github.com/SCCapstone/RogueGames/wiki/Design)
-* [UI](https://github.com/SCCapstone/RogueGames/wiki/User-Interface)
+* [Menus/UI](https://github.com/SCCapstone/RogueGames/wiki/Menus-&-User-Interface)
 * [Interactable](https://github.com/SCCapstone/RogueGames/wiki/Interactable)
 * [Crafting](https://github.com/SCCapstone/RogueGames/wiki/Crafting)
 * [Combat](https://github.com/SCCapstone/RogueGames/wiki/Combat)
