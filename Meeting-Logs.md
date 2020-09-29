@@ -1,4 +1,49 @@
 **Place for weekly meeting logs**
+## Team Meeting 29 Sept 2020 Report ##
+*Team Meetings are moved to Tuesday, 11:30am EST*
+
+This meeting provided a retrospective on the design milestone and laid out the next two goals for the project. 
+
+Previous week:
+Everyone was able to get a fairly in-depth design document for their individual systems. Mark will compile personal logs for Vidal's progress report. 
+Additionally, everyone agreed to stay with their design system for proof of concept development.
+
+This week:
+Goal one: [Requirements page](https://capstone.cse.sc.edu/milestone/requirements/)
+Everyone will have to convert their design documents into a list of goals focusing on how to implement their system. Basically, break down each section of the task, then create a sub-list of how that will be created.
+Example: UI/Menus
+1. In-game UI (Focus on doing x and y in order to implement)
+1.1. health bar (Probably made with an array, or something
+1.2. inventory
+1.3. sticky notes
+2. Pause Menu
+2.1. ~
+2.2. ~
+2.3. ~
+3. Main Menu
+3.1. ~
+3.2. ~
+3.3. ~
+
+Make a draft of your design requirements by next Tuesday, so that the group can come together and make a full Proof of Concept requirements list. 
+
+Goal two: [Research](https://capstone.cse.sc.edu/milestone/research/)
+This is INDIVIDUALLY GRADED!!!
+Everyone will have to [make their own repository](https://capstone.cse.sc.edu/milestone/research/#deliverables) through the capstone site. This repository should contain a basic Unity project with two main things:
+1. This should have a movable character. Nothing too complex, just make sure you can work in the environment
+2. a basic prototype for your subsystem. Have an initial example of how your system will work to allow you to familiarize yourself with Unity. This prototype doesn't have to be the full system, but it must be more than a 'hello world.'  Take this time to mess around in Unity so that you will know how to contribute to the main project. 
+
+Try to make your GitHub repository and start working on basic movement for this week. You will want a base to work from for developing your prototype in the coming week. 
+
+NOTE: Try to get in touch with Alex by Saturday, preferably when you are writing your personal log. This will allow them to make sure everyone is on track and help out where it is needed. Treat it as a soft-deadline; have as much work done as possible when meeting so that you can discuss and check-in. However, it is understandable when too much happens in a week. Check-ins are so that Alex knows what work you have done and can plan accordingly. 
+When contacting Alex, please make a little note:
+A. List of what you did/worked on (Its okay to say nothing)
+B. List of tasks for you to complete next (there is always something to do)
+
+First priority is the requirements draft, as we need to meet about that. Individual work needs to be done by Oct 11th. 
+
+
+
 ## Team Meeting 21 Sept 2020 Report ##
 This meeting brought together group brainstorms and defined the wireframe project design description the team will use. 
 
