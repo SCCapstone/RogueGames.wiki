@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 03 Oct 2020
+Began with managing of requirements page, helped organize subsystems, checked in with Team members, and began my individual research repository. 
+
 ## 26 Sept 2020
 Helped critique and brainstorm about Design ideas, making sure the teams ideas also adhered to best-practices in the game-making industry. 
 
