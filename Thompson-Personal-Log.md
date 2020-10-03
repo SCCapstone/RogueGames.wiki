@@ -14,6 +14,10 @@ Set up an itch.io account for RogueGames, created the "Mark Livingston" persona 
 Slight practice in Unity, playing around with UI/Menu designs. (Week taken up by family issues, unfortunately not much progress made as a result.)
 
 
-## **September 19th:**
+## **September 26th:**
 
 Built wireframes for the main menu, pause menu, and in-game user interface.
+
+## **October 3rd:**
+
+Mostly finished with UI/Menus Requirements, doing some fine-tuning before Tuesday. Midway through with the Unity Beginner Code project with the intent of studying up on C# for when we begin working on the Proof of Concept.
