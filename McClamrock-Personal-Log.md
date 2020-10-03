@@ -10,3 +10,7 @@ Created possible crafting systems and recipes. Began working on a more definite 
 Found more resources to use for the wireframe and began some wireframe worm on Figma.
 ### September 26th
 Completed my wireframe and added screenshots of each of the options into our issues.
+### September 30th
+Began tutorials in Unity so I can start moving from ideas to demos.
+### October 3rd 
+Wrote up Requirement Milestone information for the crafting system.
