@@ -84,7 +84,7 @@ Requirements Page (PoC):
 - 14.1 The dead body of the player -> placed where the player was killed and randomly have different items from the player's inventory. It would also have a key if the player died with the key to the next door. It would be a use button to interact with and automatically places the items in the players inventory.
 - 14.2 Crafting Interactable -> An interactable crafting item in some rooms that hints at new crafting recipes. Something like a crafting table with a sketch and one ingredient already present. For example, a sketch of a steel sword with one piece of steel in requiring the player to add a plank and another piece of steel.
 
-The proof of Concept will cover up to Number 8. Further systems can be developed in the future. 
+The proof of Concept will cover 1 through 7. Further systems can be developed in the future. 
 
 All members should now prioritize their individual system prototypes for the [Research Milestone](https://capstone.cse.sc.edu/milestone/research/). It is recommended that you have a movable player character, and a basic prototype of your specific subsystem in the game. This should allow you to have an idea of how you want to implement your system and interact with other systems. While programming, try to think of ways to future proof your code, and make sure you have an effective commenting system/API. Try to implement the systems labelled in the highest-priority requirement (i.e. simple combat). 
 Additionally, Please check-in with Alex by Saturday, 10 Oct. 
