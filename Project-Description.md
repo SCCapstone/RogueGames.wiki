@@ -21,5 +21,5 @@ Enemies might be demons/devils, and inspired by classical forms of devils.
 Idea is to have a slightly goofy tone: downplay the darkness of the setting. Maybe a boss can put out lines at the beginning of a fight like "Prepare to di- wait, why do you have a nuke!? Where in here did you find that?!?". 
 
 How will we make this game?
-We plan to use Unity and C#/C++ in order to build Project: Brimstone. Since we're being tested on our ability to code, we'll look to mostly use Unity assets for the artsy side of the project, while hard-coding the functionality through C#/C++.
+We plan to use Unity and C# in order to build Project: Brimstone. Since we're being tested on our ability to code, we'll look to mostly use Unity assets for the artsy side of the project, while hard-coding the functionality through C#/C++.
 	
