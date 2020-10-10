@@ -1,4 +1,9 @@
 ### Alex Johnson Personal Log
+## 10 Oct 2020
+Compiled group requirements into requirements list, added each item as an issue, added PoC requirements with tag
+Created separate research milestone Project that randomly generates dungeons
+Checked in with members and helped with general issues. 
+
 ## 03 Oct 2020
 Began with managing of requirements page, helped organize subsystems, checked in with Team members, and began my individual research repository. 
 
