@@ -1,5 +1,5 @@
 **Place for weekly meeting logs**
-## Team Meeting 06 Sept 2020 Report ##
+## Team Meeting 06 Oct 2020 Report ##
 
 Previous Week:
 The team began to design, prototype, and make requirements lists for their individual subsystems.
