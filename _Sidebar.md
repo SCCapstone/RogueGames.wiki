@@ -6,6 +6,7 @@
 ## Milestones
 * [Project Description ](https://github.com/SCCapstone/RogueGames/wiki/Project-Description) 
 * [Team Organization](https://github.com/SCCapstone/RogueGames/wiki/Team-Organization)
+* [Requirements](https://github.com/SCCapstone/RogueGames/wiki/Requirements)
 ### Personas/User Stories
 * [User Stories](https://github.com/SCCapstone/RogueGames/wiki/User-Stories)
 * [Persona 1](https://github.com/SCCapstone/RogueGames/wiki/Personas-1)
