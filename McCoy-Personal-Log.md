@@ -6,3 +6,7 @@ I created the Charlie Smith Persona and added the Persona and User pages in the 
 (Written late) Hand drew some interactable designs for the first design meeting we held
 # Sep 26 2020
 I created the interactable design page and organized the wiki for the other design pages.
+# Oct 4
+Didn't do anything this week
+# Oct 11
+I created the requirements page and the interactable deliverable 
