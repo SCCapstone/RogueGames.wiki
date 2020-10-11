@@ -21,3 +21,7 @@ Built wireframes for the main menu, pause menu, and in-game user interface.
 ## **October 3rd:**
 
 Mostly finished with UI/Menus Requirements, doing some fine-tuning before Tuesday. Midway through with the Unity Beginner Code project with the intent of studying up on C# for when we begin working on the Proof of Concept.
+
+## **October 11th:**
+
+Finished working on the 'Menu and UI' prototype for Project Brimstone to fulfill the Research milestone for the class. My personal repo where the prototype's files are stored is located here: [Thompson Repo Link](https://github.com/SCCapstone/m3-jameset2599). The video demonstrating the prototype's functions is located here: [Youtube Link](https://youtu.be/8NckVLDLcfQ).
