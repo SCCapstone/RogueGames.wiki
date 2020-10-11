@@ -9,6 +9,7 @@
 * [Persona 2](https://github.com/SCCapstone/RogueGames/wiki/Persona-2)
 * [Persona 3](https://github.com/SCCapstone/RogueGames/wiki/Persona-3)
 * [Design](https://github.com/SCCapstone/RogueGames/wiki/Design)
+* [Requirements](https://github.com/SCCapstone/RogueGames/wiki/Requirements)`
 
 ## Tutorials
 
