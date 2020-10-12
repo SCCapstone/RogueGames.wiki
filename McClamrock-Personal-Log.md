@@ -14,3 +14,9 @@ Completed my wireframe and added screenshots of each of the options into our iss
 Began tutorials in Unity so I can start moving from ideas to demos.
 ### October 3rd 
 Wrote up Requirement Milestone information for the crafting system.
+### October 9th
+Began Unity tutorial for dragging objects
+### October 10th
+Unity Tutorial for creating interactable objects
+### October 11th 
+Unity Tutorial + My own coding for creating crafting recipes
