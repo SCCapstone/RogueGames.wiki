@@ -19,4 +19,4 @@ Began Unity tutorial for dragging objects
 ### October 10th
 Unity Tutorial for creating interactable objects
 ### October 11th 
-Unity Tutorial + My own coding for creating crafting recipes
+Unity Tutorial + My own coding for creating crafting recipes. Added to repo at https://github.com/SCCapstone/m3-lukasm-usc
