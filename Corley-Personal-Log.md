@@ -9,3 +9,9 @@ I created rough design concepts for enemies and combat strategies/systems.
 
 ### Sep 26, 2020
 I finalized my enemy designs and combat dynamics with 3 wireframes. 1 is on enemy types and the other two are on early and late game combat examples.
+
+### Oct 3, 2020
+Created combat and enemy requirements list
+
+### Sep 10, 2020
+Created the combat prototype for our project. It includes player movement, attacking, damage, enemy spawning, and basic enemy AI types.
