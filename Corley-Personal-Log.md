@@ -13,5 +13,5 @@ I finalized my enemy designs and combat dynamics with 3 wireframes. 1 is on enem
 ### Oct 3, 2020
 Created combat and enemy requirements list.
 
-### Sep 10, 2020
+### Oct 10, 2020
 Created the combat prototype for our project. It includes player movement, attacking, damage, enemy spawning, and basic enemy AI types.
