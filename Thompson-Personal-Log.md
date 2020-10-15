@@ -25,3 +25,7 @@ Mostly finished with UI/Menus Requirements, doing some fine-tuning before Tuesda
 ## **October 11th:**
 
 Finished working on the 'Menu and UI' prototype for Project Brimstone to fulfill the Research milestone for the class. My personal repo where the prototype's files are stored is located here: [Thompson Repo Link](https://github.com/SCCapstone/m3-jameset2599). The video demonstrating the prototype's functions is located here: [Youtube Link](https://youtu.be/8NckVLDLcfQ).
+
+## **October 15th:**
+
+Worked on the 'Menu and UI' elements to help build the 'Architecture' page for Project Brimstone by creating a View image to show the connections between the gameplay, pause menus, and main menu, as well as a UML diagram to show the scripts and how they contribute to the UI and the rest of the game.
