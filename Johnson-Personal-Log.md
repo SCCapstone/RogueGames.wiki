@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 17 Oct 2020
+This week I made sure the team had the proper organization to delegate sections of our architecture design to each member, and I also designed the individual Dungeon Manager UML diagram. 
+
 ## 10 Oct 2020
 Compiled group requirements into requirements list, added each item as an issue, added PoC requirements with tag
 Created separate research milestone Project that randomly generates dungeons
