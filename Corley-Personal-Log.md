@@ -15,3 +15,6 @@ Created combat and enemy requirements list.
 
 ### Oct 10, 2020
 Created the combat prototype for our project. It includes player movement, attacking, damage, enemy spawning, and basic enemy AI types.
+
+### Oct 17, 2020
+Created UML diagram for combat components: enemies, weapons, player, etc.
