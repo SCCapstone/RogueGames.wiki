@@ -1,5 +1,5 @@
 # Architecture Milestone
-The team will be using a premade sprite set for the majority of the artwork linked [here](https://raou.itch.io/dungeon-tileset-top-down-rpg)
+The team will be using a premade sprite set for the majority of the artwork linked here [ ](https://raou.itch.io/dungeon-tileset-top-down-rpg)
 This artwork was already paid for by Alex Johnson (@JVJohnson) before the semester started and we voted on using it in a currently closed issue.
 The images are the different UML diagrams and a basic view of the game showing the different interaction of object interfaces and different attributes
 required by each individual section. The UMLs are label above the image. 
