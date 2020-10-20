@@ -20,3 +20,7 @@ Began Unity tutorial for dragging objects
 Unity Tutorial for creating interactable objects
 ### October 11th 
 Unity Tutorial + My own coding for creating crafting recipes. Added to repo at https://github.com/SCCapstone/m3-lukasm-usc
+### October 16th
+Starting looking at UML diagram, decided to use LucidChart
+### October 18th 
+Completed my UML diagram and uploaded it.
