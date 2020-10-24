@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 24 Oct 2020
+This week I helped organize who needs to push to the repository and how we should make the README for our project. 
+
 ## 17 Oct 2020
 This week I made sure the team had the proper organization to delegate sections of our architecture design to each member, and I also designed the individual Dungeon Manager UML diagram. 
 
