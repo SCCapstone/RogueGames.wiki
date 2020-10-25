@@ -12,3 +12,5 @@ Didn't do anything this week
 I created the requirements page and the interactable deliverable https://github.com/sharkymark/m3-sharkymark/tree/main
 # Oct 18
 I created and linked the architecture page as well as the interactable UML
+# Oct 25 
+Completed the individual portion of the source control milestone
