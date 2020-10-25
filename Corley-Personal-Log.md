@@ -18,3 +18,6 @@ Created the combat prototype for our project. It includes player movement, attac
 
 ### Oct 17, 2020
 Created UML diagram for combat components: enemies, weapons, player, etc.
+
+### Oct 23, 2020
+Updated the readme and did a merge with master branch.
