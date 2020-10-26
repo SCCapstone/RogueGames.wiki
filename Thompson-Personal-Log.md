@@ -29,3 +29,7 @@ Finished working on the 'Menu and UI' prototype for Project Brimstone to fulfill
 ## **October 15th:**
 
 Worked on the 'Menu and UI' elements to help build the 'Architecture' page for Project Brimstone by creating a View image to show the connections between the gameplay, pause menus, and main menu, as well as a UML diagram to show the scripts and how they contribute to the UI and the rest of the game.
+
+## **October 25th:**
+
+Fulfilled requirements of the 'Source Control' individual milestone. Created the 'menu-ui-prototype' branch, edited README.md pushed my Research prototype project to the Github. Also created the 'menu-ui-add' branch, edited README.md again, and merged changes from 'menu-ui-add' into 'menu-ui-prototype'.
