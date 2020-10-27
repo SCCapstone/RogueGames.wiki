@@ -22,7 +22,7 @@ Security:
 
 Please make sure you have completed your wiki pages by next Sunday, Nov 1st. Please also do any work you can on moving your prototypes to your development branches and working out how they will fit into the game at large. Big focus on mechanics right now; visual and level design can be adjusted later. 
 
-**Sorry, Looks like I forgot to save the Oct13/Oct20th meeting logs. Would have been a simple overview of Architecture and Source Control. Check the wiki pages for more info. **
+## **Sorry, Looks like I forgot to save the Oct13/Oct20th meeting logs. Would have been a simple overview of Architecture and Source Control. Check the wiki pages for more info.** ##
 ## Team Meeting 06 Oct 2020 Report ##
 
 Previous Week:
