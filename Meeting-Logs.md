@@ -1,4 +1,28 @@
 **Place for weekly meeting logs**
+## Team Meeting 27 Oct 2020 ##
+Previous Week: 
+Source Control and Git Push/Merging. 
+
+This Week:
+Ethical, Legal, and Security Concerns. 
+
+Make wiki pages relating to each of the three ideas. James&Lukas will be working on the Legal Concerns, Mark&Logan will be working on Ethical, and Alex will be working on Security. Please feel free to brainstorm in the issue comments. Mark will throw up separate wiki pages for each of the concepts, and also fill out the progress report. 
+
+Ideas for each:
+
+Legal: 
+* Would need a Unity License to Monetize game at all
+* Want to make sure game themes don't step on any copyright laws
+Ethical:
+* Possible ethical ramifications with using a demon/hell setting? Maybe?
+* Creating a game for streamers and Youtubers? The whole "are videos of someone playing a game ethical to the developer?"
+Security:
+* Want to make sure there is no user data stored
+* Make sure Program doesn't provide some type of backdoor or Issue where it can corrupt memory
+
+Please make sure you have completed your wiki pages by next Sunday, Nov 1st. Please also do any work you can on moving your prototypes to your development branches and working out how they will fit into the game at large. Big focus on mechanics right now; visual and level design can be adjusted later. 
+
+**Sorry, Looks like I forgot to save the Oct13/Oct20th meeting logs. Would have been a simple overview of Architecture and Source Control. Check the wiki pages for more info. **
 ## Team Meeting 06 Oct 2020 Report ##
 
 Previous Week:
