@@ -24,3 +24,5 @@ Unity Tutorial + My own coding for creating crafting recipes. Added to repo at h
 Starting looking at UML diagram, decided to use LucidChart
 ### October 18th 
 Completed my UML diagram and uploaded it.
+### October 26th
+Read through the readme and made a repository and merged it to the master. Began looking at my code again to decide what all to commit.
