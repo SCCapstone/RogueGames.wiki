@@ -11,6 +11,10 @@
 * [Design](https://github.com/SCCapstone/RogueGames/wiki/Design)
 * [Requirements](https://github.com/SCCapstone/RogueGames/wiki/Requirements)`
 * [Architecture](https://github.com/SCCapstone/RogueGames/wiki/Architecture)
+* [Ethical Issues](https://github.com/SCCapstone/RogueGames/wiki/Ethical-Issues)
+* [Legal Issues](https://github.com/SCCapstone/RogueGames/wiki/Legal-Issues)
+* [Security Issues](https://github.com/SCCapstone/RogueGames/wiki/Security-Issues)
+
 
 ## Tutorials
 
