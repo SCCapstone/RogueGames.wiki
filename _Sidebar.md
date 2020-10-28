@@ -8,6 +8,10 @@
 * [Team Organization](https://github.com/SCCapstone/RogueGames/wiki/Team-Organization)
 * [Requirements](https://github.com/SCCapstone/RogueGames/wiki/Requirements)
 * [Architecture](https://github.com/SCCapstone/RogueGames/wiki/Architecture)
+* [Ethical Issues](https://github.com/SCCapstone/RogueGames/wiki/Ethical-Issues)
+* [Legal Issues](https://github.com/SCCapstone/RogueGames/wiki/Legal-Issues)
+* [Security Issues](https://github.com/SCCapstone/RogueGames/wiki/Security-Issues)
+
 ### Personas/User Stories
 * [User Stories](https://github.com/SCCapstone/RogueGames/wiki/User-Stories)
 * [Persona 1](https://github.com/SCCapstone/RogueGames/wiki/Personas-1)
