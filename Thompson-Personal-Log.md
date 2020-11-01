@@ -33,3 +33,7 @@ Worked on the 'Menu and UI' elements to help build the 'Architecture' page for P
 ## **October 25th:**
 
 Fulfilled requirements of the 'Source Control' individual milestone. Created the 'menu-ui-prototype' branch, edited README.md pushed my Research prototype project to the Github. Also created the 'menu-ui-add' branch, edited README.md again, and merged changes from 'menu-ui-add' into 'menu-ui-prototype'.
+
+## **November 1st:**
+
+Worked with Lukas to write the 'Legal Issues' wiki page (https://github.com/SCCapstone/RogueGames/wiki/Legal-Issues) to fulfill the 'Ethical, Legal, and Security Considerations' Milestone.
