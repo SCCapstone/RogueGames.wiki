@@ -1,1 +1,1 @@
-"Text here"
+The only major ethical concern we’ve come across so far would be the fact that the game takes place in hell and features demons and other hellish imagery. This could be seen as insensitive to certain religions, although the imagery will be stylized and accompanied by a jovial tone. Since we don’t plan on having any networked features there is little chance users will harm one another or the public with the application itself.
