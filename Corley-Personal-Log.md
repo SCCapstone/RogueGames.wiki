@@ -21,3 +21,6 @@ Created UML diagram for combat components: enemies, weapons, player, etc.
 
 ### Oct 23, 2020
 Updated the readme and did a merge with master branch.
+
+### Nov 1, 2020
+Worked on ethical issues with Mark regarding the game setting and violence.
