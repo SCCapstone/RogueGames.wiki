@@ -14,3 +14,5 @@ I created the requirements page and the interactable deliverable https://github.
 I created and linked the architecture page as well as the interactable UML
 # Oct 25 
 Completed the individual portion of the source control milestone
+# Oct 28
+Completed the Ethical page for the milestone
