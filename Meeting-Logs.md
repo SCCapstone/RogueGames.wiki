@@ -1,4 +1,19 @@
 **Place for weekly meeting logs**
+## Team Meeting 3 Nov 2020 ##
+Previous week:
+Ethical, legal, and Security Concerns
+
+Everyone did a good job with their individual pages, should be fine for Vidal and the TAs. Make sure to keep the main ideas in mind, and give a quick read to the pages you didn't write. 
+
+This Week:
+Stage 1 of Proof Of Concept Development.
+
+Try to implement your individual research project on your development branch. Pull from the current main and use it as a base. Once you have that, think about how you can tweak your systems to work better with the rest of the team's projects. Try to tweak a bit and work on smooth, satisfying mechanics. images don't matter as much right now; use what you have available in the Tile set we chose. If you are feeling artistic, you can also Copy-paste different predefined sprites to make new ones. This is not required, though. Feel free to also ask Alex for access to the other sprite sheets shown in [the voting issue](https://github.com/SCCapstone/RogueGames/issues/31). 
+
+Post any updates to [the new issue for this](https://github.com/SCCapstone/RogueGames/issues/57) if you can't in the discord. Let Alex know about any life updates or obstacles to completing your task.
+
+Good luck
+
 ## Team Meeting 27 Oct 2020 ##
 Previous Week: 
 Source Control and Git Push/Merging. 
