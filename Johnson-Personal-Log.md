@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 31 Oct 2020
+This week I worked on the security wiki page and helped organize groups into making the ethical and legal pages, as well as providing a once-over to make sure they were fine. 
+
 ## 24 Oct 2020
 This week I helped organize who needs to push to the repository and how we should make the README for our project. 
 
