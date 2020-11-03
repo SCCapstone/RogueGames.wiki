@@ -26,4 +26,5 @@ Starting looking at UML diagram, decided to use LucidChart
 Completed my UML diagram and uploaded it.
 ### October 26th
 Read through the readme and made a repository and merged it to the master. Began looking at my code again to decide what all to commit.
-### October 30th Looked over James Thompson's work on finding potential legal issues for our project to verify information. 
+### October 30th 
+Looked over James Thompson's work on finding potential legal issues for our project to verify information. 
