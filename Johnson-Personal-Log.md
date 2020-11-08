@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 07 Nov 2020
+This week I was able to get everyone together to decide how we want to organize the last 4 weeks, and spent a bit of time re-structuring my research code to fit with the desired final product. 
+
 ## 31 Oct 2020
 This week I worked on the security wiki page and helped organize groups into making the ethical and legal pages, as well as providing a once-over to make sure they were fine. 
 
