@@ -28,3 +28,5 @@ Completed my UML diagram and uploaded it.
 Read through the readme and made a repository and merged it to the master. Began looking at my code again to decide what all to commit.
 ### October 30th 
 Looked over James Thompson's work on finding potential legal issues for our project to verify information. 
+### November 8th
+Haven't had much time to work on the project recently, but planning to merge our projects together soon and will begin looking into that shortly.
