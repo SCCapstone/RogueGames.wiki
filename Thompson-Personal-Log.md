@@ -37,3 +37,7 @@ Fulfilled requirements of the 'Source Control' individual milestone. Created the
 ## **November 1st:**
 
 Worked with Lukas to write the 'Legal Issues' wiki page (https://github.com/SCCapstone/RogueGames/wiki/Legal-Issues) to fulfill the 'Ethical, Legal, and Security Considerations' Milestone.
+
+## **November 9th:**
+
+Rebuilt the Menu and UI prototype with our repo's Unity project, found under branch "menu-and-ui". Main Menu, Pause Menu, Health functionality are ready to roll, Inventory and Movement need work with the new scripts added by other members.
