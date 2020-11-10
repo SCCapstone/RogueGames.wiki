@@ -24,3 +24,6 @@ Updated the readme and did a merge with master branch.
 
 ### Nov 1, 2020
 Worked on ethical issues with Mark regarding the game setting and violence.
+
+### Nov 7, 2020
+Created combat branch, copied in assets from the combat prototype, and tested the code in the project.
