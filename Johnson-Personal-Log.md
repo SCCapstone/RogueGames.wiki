@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 14 Nov 2020
+This week I helped organize our meeting and worked on adapting the level generation system. I made the prefabs and made it generate full levels at once. 
+
 ## 07 Nov 2020
 This week I was able to get everyone together to decide how we want to organize the last 4 weeks, and spent a bit of time re-structuring my research code to fit with the desired final product. 
 
