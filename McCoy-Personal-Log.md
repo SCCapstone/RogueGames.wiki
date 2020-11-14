@@ -16,3 +16,5 @@ I created and linked the architecture page as well as the interactable UML
 Completed the individual portion of the source control milestone
 # Oct 28
 Completed the Ethical page for the milestone
+# Nov 7
+Didn't have time to work this week
