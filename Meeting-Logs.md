@@ -1,4 +1,19 @@
 **Place for weekly meeting logs**
+## Team Meeting 17 Nov 2020 ##
+Forgot previous week, but it was just getting out prototype onto our development branches. 
+
+This week: Brushing branches up for merge
+
+Most everyone was able to complete their points. However, Lukas had some trouble with Crafting, and Mark didn't have internet to work with. Their highest priorities should be fixing that up. 
+
+Next Week: Merging
+
+Alex and Logan will merge Level Generation and Combat to the Develop branch, and make sure that all works. Alex Will add a room manager, which should allow easy integration for enemy spawning. 
+
+Lukas and James will merge the UI and crafting to a develop-2 branch so they can make sure their stuff is working nicely. 
+
+By the next team meeting, both branches should be up to merge. Additionally, Mark's interactables should be working and ready to be added to level generation. That way, we can have a finished game and make the video for it before Dec 04. 
+
 ## Team Meeting 3 Nov 2020 ##
 Previous week:
 Ethical, legal, and Security Concerns
