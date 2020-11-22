@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 21 Nov 2020
+This week I developed the controls manager and Room manager and helped merge Logan's combat branch into my level generation on the develop branch. 
+
 ## 14 Nov 2020
 This week I helped organize our meeting and worked on adapting the level generation system. I made the prefabs and made it generate full levels at once. 
 
