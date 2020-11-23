@@ -30,3 +30,11 @@ Read through the readme and made a repository and merged it to the master. Began
 Looked over James Thompson's work on finding potential legal issues for our project to verify information. 
 ### November 8th
 Haven't had much time to work on the project recently, but planning to merge our projects together soon and will begin looking into that shortly.
+### November 12th 
+Worked to get the inventory scripts better on my side
+### November 16th 
+Planned to merge projects with James Thompson and tried to resolve some errors with the new crafting
+### November 21st 
+Sent over my inventory work to let James begin making sure it doesn't clash with his work
+### November 23rd 
+Finishing up Inventory merging so I can start focusing on getting Crafting ready for the POC.
