@@ -45,3 +45,7 @@ Rebuilt the Menu and UI prototype with our repo's Unity project, found under bra
 ## **November 17th:**
 
 More work on the Menu/UI branch: added Options menu w/ functionality and linked to Main menu. Tried to work on Inventory system, nothing complete yet.
+
+## **November 24th:**
+
+Cleaned up Menu/UI branch, merged to new branch "develop-2" to prepare for a merge with Lukas' branch "feature-crafting". Issues on Lukas' side caused difficulties with a merge prior, but will be done ASAP.
