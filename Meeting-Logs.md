@@ -1,4 +1,11 @@
 **Place for weekly meeting logs**
+## Team Meeting 24 Nov 2020 ##
+Logan and Alex merged their branches onto Develop, and James merged his branch onto develop-2. Lukas is having some issues merging crafting, and Mark still needs a few things before he can merge. 
+
+Alex found some sound effects and a song to implement, which James will see about playing through the audio mixer. Lukas will merge the crafting into the menu branch. Mark will finalize the interactables. Logan will fix up some bugs and help merges onto develop. 
+
+By next Tuesday, these issues _should_ be resolved and merged into one main develop branch. We can then make an executable and push it as our v0.1 for the Proof of Concept. 
+
 ## Team Meeting 17 Nov 2020 ##
 Forgot previous week, but it was just getting out prototype onto our development branches. 
 
