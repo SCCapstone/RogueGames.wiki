@@ -18,3 +18,5 @@ Completed the individual portion of the source control milestone
 Completed the Ethical page for the milestone
 # Nov 7
 Didn't have time to work this week
+#Nov 21
+Worked on the Proof of Concept Milestone
