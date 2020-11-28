@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 28 Nov 2020
+Due to Thanksgiving, I really only helped with organization and admin work. 
+
 ## 21 Nov 2020
 This week I developed the controls manager and Room manager and helped merge Logan's combat branch into my level generation on the develop branch. 
 
