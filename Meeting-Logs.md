@@ -4,15 +4,15 @@ Tentative team meeting scheduled for next Tuesday, December 8th, as a semester-r
 
 This week not too much got done due to thanksgiving. Lukas and Mark are just about ready to merge their branches so the main tasks this week are:
 * Wednesday-Thursday
-* * Lukas & James: Merge crafting into develop-2
-* * Logan & Mark: Merge interactables into develop
+    * Lukas & James: Merge crafting into develop-2
+    * Logan & Mark: Merge interactables into develop
 * Thursday-Friday
-* * All: Merge develop-2 into develop, create scene, create video. 
+    * All: Merge develop-2 into develop, create scene, create video. 
 
 * Additional tasks (Lower priority)
-* * Logan can save important scene objects as prefabs in another folder (Resources, see if there is another, non-loaded folder to use)
-* * Alex will be disposed working on final projects, but is open to help out when needed
-* * Team should develop an end-game state: interactable to find, item to craft, even just a simple button. Something
+    * Logan can save important scene objects as prefabs in another folder (Resources, see if there is another, non-loaded folder to use)
+    * Alex will be disposed working on final projects, but is open to help out when needed
+    * Team should develop an end-game state: interactable to find, item to craft, even just a simple button. Something
 
 
 ## Team Meeting 24 Nov 2020 ##
