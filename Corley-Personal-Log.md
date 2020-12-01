@@ -30,3 +30,9 @@ Created combat branch, copied in assets from the combat prototype, and tested th
 
 ### Nov 15, 2020
 Refactored combat code to conform with the style guide. Reorganized combat assets for extensibility. Added support for spawn points.
+
+### Nov 22, 2020
+Merged combat branch into develop by means of asset package. Implemented enemy spawning in locked room; room unlocks after enemies are dead.
+
+### Nov 30, 2020
+Fixed issues with colliders on arrows and player.
