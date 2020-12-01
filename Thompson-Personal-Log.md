@@ -49,3 +49,7 @@ More work on the Menu/UI branch: added Options menu w/ functionality and linked 
 ## **November 24th:**
 
 Cleaned up Menu/UI branch, merged to new branch "develop-2" to prepare for a merge with Lukas' branch "feature-crafting". Issues on Lukas' side caused difficulties with a merge prior, but will be done ASAP.
+
+## **December 1st:**
+
+Built music/SFX settings and added BGM to in-game scene. More preparation to merge for Proof of Concept demo. (Big work week/Thanksgiving...not much done.) 
