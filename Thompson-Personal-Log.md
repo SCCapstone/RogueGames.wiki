@@ -52,4 +52,8 @@ Cleaned up Menu/UI branch, merged to new branch "develop-2" to prepare for a mer
 
 ## **December 1st:**
 
-Built music/SFX settings and added BGM to in-game scene. More preparation to merge for Proof of Concept demo. (Big work week/Thanksgiving...not much done.) 
+Built music/SFX settings and added BGM to in-game scene. More preparation to merge for Proof of Concept demo. (Big work week/Thanksgiving...not much done.)
+
+## **December 4th: (Final PoC Log)**
+
+Helped merge mine, Lukas' inventory code, and Mark's interactable code into branch 'develop-2', then merged into 'develop' with Logan's combat code and Alex's dungeon generation code. Put together everybody's work into a working scene, built the project into an .exe file, and turned in the PoC Demo. Narrated and uploaded the PoC Demo Video with help from all other members.
