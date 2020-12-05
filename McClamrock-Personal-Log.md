@@ -38,3 +38,15 @@ Planned to merge projects with James Thompson and tried to resolve some errors w
 Sent over my inventory work to let James begin making sure it doesn't clash with his work
 ### November 23rd 
 Finishing up Inventory merging so I can start focusing on getting Crafting ready for the POC.
+### November 28th
+Began working on hotbar and drag and drop ability for items.
+### November 30th 
+Finished item generation into inventory and ability to add items to hotbar
+### December 1st 
+Added I button as functionality to open and close inventory
+### December 2nd
+Added crafting inventory for next semester (no recipes implemented yet)
+### December 3rd 
+worked to ensure the builds interacted well. Worked to make chest interactable add items to inventory.
+### December 4th 
+Issue solving for POC Demo, working to get video recorded.
