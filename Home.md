@@ -14,6 +14,7 @@
 * [Ethical Issues](https://github.com/SCCapstone/RogueGames/wiki/Ethical-Issues)
 * [Legal Issues](https://github.com/SCCapstone/RogueGames/wiki/Legal-Issues)
 * [Security Issues](https://github.com/SCCapstone/RogueGames/wiki/Security-Issues)
+* [PoC Demo Video Notes](https://github.com/SCCapstone/RogueGames/wiki/PoC-Demo-Video-Notes)
 
 
 ## Tutorials
