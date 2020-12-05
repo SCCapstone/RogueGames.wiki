@@ -20,3 +20,7 @@ Completed the Ethical page for the milestone
 Didn't have time to work this week
 #Nov 21
 Worked on the Proof of Concept Milestone
+# Nov 28
+Finished working on develop-2 branch integrating the interactables, inventory and UI
+# Dec 5 
+Helped create final release for the Proof Of Concept Milestone
