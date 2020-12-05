@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 04 Dec 2020
+Unfortunately, I wasn't able to help the merges much this week. I popped in on Friday to make sure we got all of our requirements done, and wrote a few notes for the scripting of the PoC demo video. 
+
 ## 28 Nov 2020
 Due to Thanksgiving, I really only helped with organization and admin work. 
 
