@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 23 Jan 2021
+I organized our new meeting time (Mondays 1:15pm) and added the Beta Issues to complete for our Beta Release in a month (!)
+
 ## 04 Dec 2020
 Unfortunately, I wasn't able to help the merges much this week. I popped in on Friday to make sure we got all of our requirements done, and wrote a few notes for the scripting of the PoC demo video. 
 
