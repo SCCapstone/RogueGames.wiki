@@ -1,4 +1,7 @@
 **Place for weekly meeting logs**
+## Team Meeting 25 Jan 2021 ##
+The team got their beta issues approved for the upcoming Beta release of Project Brimstone. Lukas and Mark should work on their individual projects, Logan will work on a behavioural test, and James and Alex will help out Lukas and Mark, as well as make a unit test and update the Readme. 
+
 ## Team Meeting 01 Dec 2020 ##
 Tentative team meeting scheduled for next Tuesday, December 8th, as a semester-review
 
