@@ -57,3 +57,7 @@ Built music/SFX settings and added BGM to in-game scene. More preparation to mer
 ## **December 4th: (Final PoC Log)**
 
 Helped merge mine, Lukas' inventory code, and Mark's interactable code into branch 'develop-2', then merged into 'develop' with Logan's combat code and Alex's dungeon generation code. Put together everybody's work into a working scene, built the project into an .exe file, and turned in the PoC Demo. Narrated and uploaded the PoC Demo Video with help from all other members.
+
+## **January 25th: (492 Start Log)**
+
+Redownloaded the current RogueGames project build (v0.1) along with Unity Game Engine and GitHub Desktop. Moved building environment to a new computer, mostly spent time making sure everything was back in order this week.
