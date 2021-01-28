@@ -50,3 +50,9 @@ Added crafting inventory for next semester (no recipes implemented yet)
 worked to ensure the builds interacted well. Worked to make chest interactable add items to inventory.
 ### December 4th 
 Issue solving for POC Demo, working to get video recorded.
+### January 18th
+Attending first meeting, googled looking into unit and behavioral tests.
+### January 24th 
+Downloaded the current master version in order to try to fix issues with the inventory so that I can begin adding crafting.
+### January 26th
+Focusing on getting past issues solved, continuing to try to get inventory finished so we can cooperate on adding in advanced functions.
