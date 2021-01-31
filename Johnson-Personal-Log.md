@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 30 Jan 2021
+Didn't get too much done this week other than organization
+
 ## 23 Jan 2021
 I organized our new meeting time (Mondays 1:15pm) and added the Beta Issues to complete for our Beta Release in a month (!)
 
