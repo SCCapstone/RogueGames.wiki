@@ -1,4 +1,9 @@
 **Place for weekly meeting logs**
+## Team Meeting 1 Feb 2021 ##
+THe team was able to implement and begin making unit/behavioral tests for the project. 
+
+This week, people should work towards completing their Beta Release goals. Additionally, Logan should see if a more robust testing system can be easily enabled, and both Logan and James should continue to implement more tests, time permitting. Also, members should make sure their code elements in Unity are placed into the default folders first, and then moved into separate subfolders per-system. 
+
 ## Team Meeting 25 Jan 2021 ##
 The team got their beta issues approved for the upcoming Beta release of Project Brimstone. Lukas and Mark should work on their individual projects, Logan will work on a behavioural test, and James and Alex will help out Lukas and Mark, as well as make a unit test and update the Readme. 
 
