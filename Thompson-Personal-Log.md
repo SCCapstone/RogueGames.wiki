@@ -61,3 +61,7 @@ Helped merge mine, Lukas' inventory code, and Mark's interactable code into bran
 ## **January 25th: (492 Start Log)**
 
 Redownloaded the current RogueGames project build (v0.1) along with Unity Game Engine and GitHub Desktop. Moved building environment to a new computer, mostly spent time making sure everything was back in order this week.
+
+## **January 31st:**
+
+Fixed the bug from PoC where the user was unable to exit game from pause menu. Created "PlayerUnitTests.cs" to test the "TakeDamage" function of Player class. Updated README.md with Testing information. Released version 0.2.
