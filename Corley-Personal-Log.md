@@ -37,5 +37,8 @@ Merged combat branch into develop by means of asset package. Implemented enemy s
 ### Nov 30, 2020
 Fixed issues with colliders on arrows and player.
 
-### Jan 25, 2020
+### Jan 25, 2021
 Met with team after the break.
+
+### Jan 31, 2021
+Created testing assembly, created first behavioral test
