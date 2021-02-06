@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 06 Feb 2021
+Worked on beta issues for level generation and did some administrative work.
+
 ## 30 Jan 2021
 Didn't get too much done this week other than organization
 
