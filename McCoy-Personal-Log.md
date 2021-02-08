@@ -26,3 +26,5 @@ Finished working on develop-2 branch integrating the interactables, inventory an
 Helped create final release for the Proof Of Concept Milestone
 # Jan 23
 Worked on the Beta Milestone
+# Feb 5
+Worked on getting the interactables integrated into our first version build 
