@@ -56,3 +56,7 @@ Attending first meeting, googled looking into unit and behavioral tests.
 Downloaded the current master version in order to try to fix issues with the inventory so that I can begin adding crafting.
 ### January 26th
 Focusing on getting past issues solved, continuing to try to get inventory finished so we can cooperate on adding in advanced functions.
+### February 1st 
+Very busy with other classes haven't had much time to look at the crafting side yet
+### February 8th
+Trying to do some error solving on my branch to make sure we can get everything working the way they worked individually
