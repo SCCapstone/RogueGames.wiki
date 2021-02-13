@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 13 Feb 2021
+Worked on new levels for generation
+
 ## 06 Feb 2021
 Worked on beta issues for level generation and did some administrative work.
 
