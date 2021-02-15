@@ -65,3 +65,7 @@ Redownloaded the current RogueGames project build (v0.1) along with Unity Game E
 ## **January 31st:**
 
 Fixed the bug from PoC where the user was unable to exit game from pause menu. Created "PlayerUnitTests.cs" to test the "TakeDamage" function of Player class. Updated README.md with Testing information. Released version 0.2.
+
+## **February 8th-15th:**
+
+Added sound effects on enemy spawns, refined UI/Menus so they scaled with screen resolution better (and generally cleaner). Looking into on-death sound effects for enemies and player, keybind options, and preparing for merging next week (February 22nd).
