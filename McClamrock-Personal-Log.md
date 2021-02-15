@@ -60,3 +60,5 @@ Focusing on getting past issues solved, continuing to try to get inventory finis
 Very busy with other classes haven't had much time to look at the crafting side yet
 ### February 8th
 Trying to do some error solving on my branch to make sure we can get everything working the way they worked individually
+### February 13th
+Cleaned up a little of the UI on my end and am starting testing to get the first few crafting recipes working as intended.
