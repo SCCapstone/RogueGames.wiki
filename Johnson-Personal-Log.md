@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 20 Feb 2021
+Completed Pits and Pillars for level generation, randomly placing them on top of rooms. 
+
 ## 13 Feb 2021
 Worked on new levels for generation
 
