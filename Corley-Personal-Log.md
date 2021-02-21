@@ -42,3 +42,9 @@ Met with team after the break.
 
 ### Jan 31, 2021
 Created testing assembly, created first behavioral test
+
+### Feb 7, 2021
+Worked on tests, researched Unity Test Framework features.
+
+### Feb 14, 2021
+Nothing to report.
