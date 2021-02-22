@@ -48,3 +48,6 @@ Worked on tests, researched Unity Test Framework features.
 
 ### Feb 14, 2021
 Nothing to report.
+
+### Feb 21, 2021
+Fixed glitches with enemy collision. Began improving combat for Beta.
