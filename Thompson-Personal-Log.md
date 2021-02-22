@@ -69,3 +69,7 @@ Fixed the bug from PoC where the user was unable to exit game from pause menu. C
 ## **February 8th-15th:**
 
 Added sound effects on enemy spawns, refined UI/Menus so they scaled with screen resolution better (and generally cleaner). Looking into on-death sound effects for enemies and player, keybind options, and preparing for merging next week (February 22nd).
+
+## **February 22nd:**
+
+Fixed earlier bug with Pause Menu: mouse function works just like it did prior to PoC Demo. Also updated so that the Player is no longer partially controllable when paused. (Before, you could still "attack" in pause. As in, you could start the attacking animation and expend weapon durability despite not really using the weapon. That has now been fixed, so that you can only attack when the game is in motion.)
