@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 27 Feb 2021
+This week I helped merge my branch into the combat branch for the beta release. 
+
 ## 20 Feb 2021
 Completed Pits and Pillars for level generation, randomly placing them on top of rooms. 
 
