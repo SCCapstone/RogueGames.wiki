@@ -28,3 +28,5 @@ Helped create final release for the Proof Of Concept Milestone
 Worked on the Beta Milestone
 # Feb 5
 Worked on getting the interactables integrated into our first version build 
+# Feb 27 
+Have had some serious issues with my laptop running unity but still trying to work on the beta milestone and merge my work.
