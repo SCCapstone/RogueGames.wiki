@@ -62,3 +62,15 @@ Very busy with other classes haven't had much time to look at the crafting side 
 Trying to do some error solving on my branch to make sure we can get everything working the way they worked individually
 ### February 13th
 Cleaned up a little of the UI on my end and am starting testing to get the first few crafting recipes working as intended.
+### February 20th
+Started working on fixing lingering bugs in crafting.
+### February 22nd
+Managed to get a working inventory and crafting system on its own, adding into the others had some issues.
+### February 24th
+Attempted to start merging dev-2 and crafting, ran into some issues with old crafting assets that I needed to be cleared.
+### February 26th 
+Removed old crafting assets from dev-2 and moved to develop-3
+### February 27th
+Got a working version merged between crafting and develop-3 and pushed changes
+### February 28th
+Small display changes for crafting, ensured everything was ready for the beta release.
