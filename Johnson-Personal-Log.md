@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 06 Mar 2021
+This week I helped plan a new meeting time
+
 ## 27 Feb 2021
 This week I helped merge my branch into the combat branch for the beta release. 
 
