@@ -1,4 +1,20 @@
 **Place for weekly meeting logs**
+## Team Meeting 8 Mar 2021 ##
+THis week, we set out our goals for the release candidate 1.
+Mark should continue working on his technical problems for the interactables.
+
+Everyone else should look at their tagged issue (advanced combat/crafting or menu/ui) and detail ONE feature they will be adding from that list. Make sure it is simple and easy. You should detail what you did and then complete it by next week, 15 March. 
+
+After this, the team should work only on fixing issues. If you see a part where something needs to be implemented to make sense (i.e. crafting should refresh weapon durability) then make an issue, assign yourself, and work on it. You want to make sure you can complete these in a week. Don't get ambitious or overly complex. You only need to do a small thing to fix an issue each week. 
+
+ALWAYS assign the issue to yourself so two people don't work on stuff at the same time. ALWAYS pull from the repository before working on it. ALWAYS make sure you aren't pushing game-breaking bugs to the branch. 
+
+Prioritize bugs before features, and prioritize small, sensible features over ambitious ones. We should be finishing up the game now, so don't try to change anything too much. 
+
+
+## 8 to 22 feb##
+Most of it had been working on the beta release. No important details
+
 ## Team Meeting 1 Feb 2021 ##
 THe team was able to implement and begin making unit/behavioral tests for the project. 
 
