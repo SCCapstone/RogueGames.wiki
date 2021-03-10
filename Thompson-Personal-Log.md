@@ -80,4 +80,4 @@ Merged all developed branches into master branch and performed final checks on t
 
 ## **March 7th:**
 
-Lots of assignments from other classes, was not able to get much done for Brimstone this week.
+Lots of assignments from other classes, was unable to get anything done for Brimstone this week.
