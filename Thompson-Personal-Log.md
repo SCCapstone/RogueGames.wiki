@@ -73,3 +73,11 @@ Added sound effects on enemy spawns, refined UI/Menus so they scaled with screen
 ## **February 22nd:**
 
 Fixed earlier bug with Pause Menu: mouse function works just like it did prior to PoC Demo. Also updated so that the Player is no longer partially controllable when paused. (Before, you could still "attack" in pause. As in, you could start the attacking animation and expend weapon durability despite not really using the weapon. That has now been fixed, so that you can only attack when the game is in motion.)
+
+## **February 28th:**
+
+Merged all developed branches into master branch and performed final checks on the Beta build. Once everything was confirmed to be working, created Beta release for the milestone.
+
+## **March 7th:**
+
+Lots of assignments from other classes, was not able to get much done for Brimstone this week.
