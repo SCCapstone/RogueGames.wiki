@@ -51,3 +51,9 @@ Nothing to report.
 
 ### Feb 21, 2021
 Fixed glitches with enemy collision. Began improving combat for Beta.
+
+### Feb 28, 2021
+Aided in merging branches for Beta. Provided help with Git troubleshooting.
+
+### March 7, 2021
+Nothing to report.
