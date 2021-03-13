@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 13 Mar 2021
+This week I did administrative duties, including listing all of our needed issues for RC1 and helping team members select one task at a time to work on.
+
 ## 06 Mar 2021
 This week I helped plan a new meeting time
 
