@@ -81,3 +81,7 @@ Merged all developed branches into master branch and performed final checks on t
 ## **March 7th:**
 
 Lots of assignments from other classes, was unable to get anything done for Brimstone this week.
+
+## **March 15th:**
+
+Finished working on Options menu (as accessed through the Pause Menu). Started work on crafting notebook via main menu.
