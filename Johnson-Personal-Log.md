@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 20 Mar 2021
+I was not able to do much this week, though I hope to implement a 'god-mode' for testing soon
+
 ## 13 Mar 2021
 This week I did administrative duties, including listing all of our needed issues for RC1 and helping team members select one task at a time to work on.
 
