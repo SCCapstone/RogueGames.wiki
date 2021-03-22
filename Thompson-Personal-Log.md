@@ -85,3 +85,7 @@ Lots of assignments from other classes, was unable to get anything done for Brim
 ## **March 15th:**
 
 Finished working on Options menu (as accessed through the Pause Menu). Started work on crafting notebook via main menu.
+
+## **March 22nd:**
+
+Heavy class-work week, mostly researched methods to implement crafting notebook on main menu.
