@@ -57,3 +57,9 @@ Aided in merging branches for Beta. Provided help with Git troubleshooting.
 
 ### March 7, 2021
 Nothing to report.
+
+### March 14, 2021
+Selected RC1 features to implement.
+
+### March 21, 2021
+Added Imp flocking behaviour, fixed minor bugs. Began researching new models for enemy AI orchestration.
