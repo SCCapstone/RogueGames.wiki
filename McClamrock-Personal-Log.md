@@ -74,3 +74,11 @@ Removed old crafting assets from dev-2 and moved to develop-3
 Got a working version merged between crafting and develop-3 and pushed changes
 ### February 28th
 Small display changes for crafting, ensured everything was ready for the beta release.
+### March 5th
+Quick break from work, a bit of looking for good sprites to use in the future.
+### March 11th
+Added a few extra objects and working on new crafting recipes.
+### March 16th
+Looking at ways to update the player held object with the crafted objects.
+### March 22nd
+Met to discuss plan. Will be adding more items and craftables and working to make the inventory and player items work together.
