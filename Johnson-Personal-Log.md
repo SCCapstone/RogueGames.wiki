@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 27 Mar 2021
+This week I added a 'God Mode' to the game and added a way to check if all rooms were completed to finish the game
+
 ## 20 Mar 2021
 I was not able to do much this week, though I hope to implement a 'god-mode' for testing soon
 
