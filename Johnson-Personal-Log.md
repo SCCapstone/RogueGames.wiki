@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 03 Apr 2021
+This week I implemented a few smaller features as well as a way to end our game through interactables
+
 ## 27 Mar 2021
 This week I added a 'God Mode' to the game and added a way to check if all rooms were completed to finish the game
 
