@@ -89,3 +89,12 @@ Finished working on Options menu (as accessed through the Pause Menu). Started w
 ## **March 22nd:**
 
 Heavy class-work week, mostly researched methods to implement crafting notebook on main menu.
+
+
+## **March 29th:**
+
+First version of crafting notebook implemented on main menu, using dropdown that pulls all crafting recipes and displays their required materials and item sprite.
+
+## **April 5th:**
+
+Added additional SFX to Player and Enemy entities and tuned up the crafting notebook to be a bit more usable.
