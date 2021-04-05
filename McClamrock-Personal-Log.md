@@ -82,3 +82,9 @@ Added a few extra objects and working on new crafting recipes.
 Looking at ways to update the player held object with the crafted objects.
 ### March 22nd
 Met to discuss plan. Will be adding more items and craftables and working to make the inventory and player items work together.
+### March 28th
+Worked to get durability fixes done, found some similar ideas online but still dealing with some errors.
+### April 1st
+Changing the durability to a static float allowed me to use it as I needed.
+### April 4th
+Added item drops to enemies. Had to delay adding more resources so we have time to finish core issues. Will add them in the next week as they do not require significant coding.
