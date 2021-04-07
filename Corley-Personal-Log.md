@@ -63,3 +63,9 @@ Selected RC1 features to implement.
 
 ### March 21, 2021
 Added Imp flocking behaviour, fixed minor bugs. Began researching new models for enemy AI orchestration.
+
+### March 28, 2021
+Added dynamic difficulty adjustment. Each enemy now has a base difficulty, the orchestrator attempts to maintain a difficulty level by instructing enemies to either act aggressive or defensive. Difficulty will also scale with regard to recent player health change.
+
+### April 4, 2021
+Assisted with RC1 release.
