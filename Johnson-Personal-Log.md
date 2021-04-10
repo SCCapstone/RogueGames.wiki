@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 10 Apr 2021
+This week involved trying to familiarize myself with Glass Opus, the software Our team is helping test for 'SnakyBusiness'
+
 ## 03 Apr 2021
 This week I implemented a few smaller features as well as a way to end our game through interactables
 
