@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 17 Apr 2021
+This week I published issues for the Glass Opus (SnakyBusiness) software and solved multiple qa issues that popped up for our QA testing
+
 ## 10 Apr 2021
 This week involved trying to familiarize myself with Glass Opus, the software Our team is helping test for 'SnakyBusiness'
 
