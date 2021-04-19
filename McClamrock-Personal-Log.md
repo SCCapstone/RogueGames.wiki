@@ -88,3 +88,7 @@ Worked to get durability fixes done, found some similar ideas online but still d
 Changing the durability to a static float allowed me to use it as I needed.
 ### April 4th
 Added item drops to enemies. Had to delay adding more resources so we have time to finish core issues. Will add them in the next week as they do not require significant coding.
+### April 11th 
+Looking into some fixes for the initial bugs being reported and looking for bugs in other groups project
+### April 19th
+Meeting to discuss website, Mark is setting it up, and assigning myself to fix the inventory items extending past box and weapon durability not being fixed on startup.
