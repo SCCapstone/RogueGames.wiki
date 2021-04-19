@@ -69,3 +69,9 @@ Added dynamic difficulty adjustment. Each enemy now has a base difficulty, the o
 
 ### April 4, 2021
 Assisted with RC1 release.
+
+### April 11, 2021
+Nothing to report
+
+### April 18, 2021
+Download and tested Glass Opus by Snaky Business. Reported 2 bugs, one related to blur application artifacts, the other an issue with full screen resizing.
