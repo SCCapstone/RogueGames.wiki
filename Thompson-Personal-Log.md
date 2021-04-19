@@ -98,3 +98,7 @@ First version of crafting notebook implemented on main menu, using dropdown that
 ## **April 5th:**
 
 Added additional SFX to Player and Enemy entities and tuned up the crafting notebook to be a bit more usable.
+
+## **April 12-19th**
+
+Testing for SnakyBusiness/Glass Opus. Looking into bugs reported from QA testing.
