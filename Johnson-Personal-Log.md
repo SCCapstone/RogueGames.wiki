@@ -1,4 +1,7 @@
 ### Alex Johnson Personal Log
+## 24 Apr 2021
+Added a few tests to the testing procedures and sqaushed 6 bugs from qa testing
+
 ## 17 Apr 2021
 This week I published issues for the Glass Opus (SnakyBusiness) software and solved multiple qa issues that popped up for our QA testing
 
