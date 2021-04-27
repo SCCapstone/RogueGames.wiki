@@ -102,3 +102,7 @@ Added additional SFX to Player and Enemy entities and tuned up the crafting note
 ## **April 12-19th**
 
 Testing for SnakyBusiness/Glass Opus. Looking into bugs reported from QA testing.
+
+## **April 27th: (1.0 RELEASE)**
+
+Made final bugfixes to Brimstone's menu, UI, and sound elements. Put together the [demo video](https://youtu.be/uWXSnP0nfYs) (with Mark's help) as well as the [presentation video](https://youtu.be/_gUdjzh8rf4) for the 1.0 Release!
