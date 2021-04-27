@@ -75,3 +75,6 @@ Nothing to report
 
 ### April 18, 2021
 Download and tested Glass Opus by Snaky Business. Reported 2 bugs, one related to blur application artifacts, the other an issue with full screen resizing.
+
+### April 26, 2021
+Fixed 2 combat related bugs, worked on final presentation
