@@ -36,3 +36,7 @@ Still working on getting unity working on local machines and then integrating in
 Pushing to develop-3 
 # April 2-12
 Had Covid and symptomatic so was unable to work on much
+# April 17
+Completed the Website milestone
+#April 26
+Worked on the final demo video milestone
