@@ -38,5 +38,5 @@ Pushing to develop-3
 Had Covid and symptomatic so was unable to work on much
 # April 17
 Completed the Website milestone
-#April 26
+# April 26
 Worked on the final demo video milestone
